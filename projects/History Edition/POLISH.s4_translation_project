@@ -806,19 +806,19 @@ Oto trojańska uprawa słoneczników. Pamiętaj, że uprawa wymaga odpowiedniej 
 Wybór
 ####
 ## Text 245 ##
-Katapultier 1-go poziomu
+Katapultier 1. poziomu
 ####
 ## Text 246 ##
 Oto katapultier pierwszego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera pierwszego poziomu musisz posiadać przenośną katapultę.
 ####
 ## Text 247 ##
-Katapultier 2-go poziomu
+Katapultier 2. poziomu
 ####
 ## Text 248 ##
 Oto katapultier drugiego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera drugiego poziomu musisz posiadać przenośną katapultę i sztabkę złota.
 ####
 ## Text 249 ##
-Katapultier 3-go poziomu
+Katapultier 3. poziomu
 ####
 ## Text 250 ##
 Oto katapultier trzeciego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera trzeciego poziomu musisz posiadać przenośną katapultę i dwie sztabki złota.
@@ -975,19 +975,19 @@ Balista
 Oto balista - potężna machina oblężnicza Trojan, wystrzeliwująca eksplodujące strzały. Balisty wyposażone są w specjalny mechanizm umożliwiający szybkie zastępowanie wystrzelonych pocisków.
 ####
 ## Text 301 ##
-Katapultier 1-go poziomu
+Katapultier 1. poziomu
 ####
 ## Text 302 ##
 Oto katapultier pierwszego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera pierwszego poziomu musisz posiadać przenośną katapultę.
 ####
 ## Text 303 ##
-Katapultier 2-go poziomu
+Katapultier 2. poziomu
 ####
 ## Text 304 ##
 Oto katapultier drugiego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera drugiego poziomu musisz posiadać przenośną katapultę i sztabkę złota.
 ####
 ## Text 305 ##
-Katapultier 3-go poziomu
+Katapultier 3. poziomu
 ####
 ## Text 306 ##
 Oto katapultier trzeciego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera trzeciego poziomu musisz posiadać przenośną katapultę i dwie sztabki złota.
@@ -1313,7 +1313,7 @@ Zniszcz wszystkie trojańskie statki i przystań wraz z umocnieniami. Przejmij z
 Zniszcz wszystkie garnizony Trojan!
 ####
 ## Text 413 ##
-Wyprodukuj 300 desek! Powołaj jednego dowódcę, 20 rycerzy 3-go poziomu, 20 łuczników 3-go poziomu i 20 złodziei. Następnie wyślij ich wszystkich w pobliże drewnianego konia!
+Wyprodukuj 300 desek! Powołaj jednego dowódcę, 20 rycerzy 3. poziomu, 20 łuczników 3. poziomu i 20 złodziei. Następnie wyślij ich wszystkich w pobliże drewnianego konia!
 ####
 ## Text 414 ##
 Wybuduj w Troi osiedle i zniszcz miasto!
@@ -1620,13 +1620,13 @@ Zbliża się ostateczne rozstrzygnięcie w wojnie z Mrocznym Plemieniem. Nasze p
 Magazyn ukończony!
 ####
 ## Text 511 ##
-Wybuduj flotę składającą się z pięciu okrętów wojennych, a następnie wybuduj promy, które zabiorą 10 żołnierzy 3-go poziomu z każdego rodzaju wojsk, oraz 3 dowódców i 10 osadników. Żegluj na północny wschód, między rafami, do obszaru zaznaczonego na zielono!
+Wybuduj flotę składającą się z pięciu okrętów wojennych, a następnie wybuduj promy, które zabiorą 10 żołnierzy 3. poziomu z każdego rodzaju wojsk, oraz 3 dowódców i 10 osadników. Żegluj na północny wschód, między rafami, do obszaru zaznaczonego na zielono!
 ####
 ## Text 512 ##
 Zniszcz osiedle Majów! Wyślij do Rzymian kapłana z prośbą o wsparcie!
 ####
 ## Text 513 ##
-Wysłannicy wszystkich narodów spotkają się na uświęconej ziemi, w centralnej części krainy. Każda z nacji reprezentowana jest przez kapłana, pięciu rycerzy, pięciu łuczników 3-go poziomu, oraz dowódcy. Święte miejsce nie może nosić żadnych śladów bytności Mrocznego Plemienia!
+Wysłannicy wszystkich narodów spotkają się na uświęconej ziemi, w centralnej części krainy. Każda z nacji reprezentowana jest przez kapłana, pięciu rycerzy, pięciu łuczników 3. poziomu, oraz dowódcy. Święte miejsce nie może nosić żadnych śladów bytności Mrocznego Plemienia!
 ####
 ## Text 514 ##
 Znajdź wyspę na południowym wschodzie. Wybuduj na niej fortecę, dużą świątynię i po jednej atrakcji z każdego rodzaju.
@@ -4683,7 +4683,7 @@ Dziesięciu wrogich łuczników zmieni się w... motyle!
 Awans
 ####
 ## Text 1474 ##
-Twoi żołnierze znajdujący się w pobliżu otrzymają promocję na następny stopień zaawansowania. Zaklęcie nie działa na żołnierzy 3-go stopnia i Dowódców.
+Twoi żołnierze znajdujący się w pobliżu otrzymają promocję na następny stopień zaawansowania. Zaklęcie nie działa na żołnierzy 3. stopnia i Dowódców.
 ####
 ## Text 1475 ##
 Kamienny deszcz
@@ -6401,7 +6401,7 @@ Poszukiwania
 Poszukiwania trwają
 ####
 ## Text 2016 ##
-Settlefest
+Wyścig osadników
 ####
 ## Text 2017 ##
 Wyjście
@@ -6518,7 +6518,7 @@ Podgląd mapy
 Zasoby
 ####
 ## Text 2055 ##
-Settlefest
+Wyścig osadników
 ####
 ## Text 2056 ##
 Ustawienia
@@ -7265,7 +7265,7 @@ Sortuj według liczby Graczy
 Sortuj według gier ligowych
 ####
 ## Text 2304 ##
-Sortuj według trybu Settlefest
+Sortuj według trybu wyścigu osadników
 ####
 ## Text 2305 ##
 Sortuj według rozmiaru mapy
@@ -7298,7 +7298,7 @@ Podgląd wł./wył.
 Gry ligowe
 ####
 ## Text 2315 ##
-Settlefest
+Wyścig osadników
 ####
 ## Text 2316 ##
 Rozmiar mapy
@@ -8046,7 +8046,7 @@ Wojownicy
 Kliknij tutaj by sprawdzić liczbę żołnierzy dowodzonych przez Gracza.
 ####
 ## Text 2564 ##
-Pokonaj Rzymian na wchodzie wyspy.
+Pokonaj Rzymian na wschodzie wyspy.
 ####
 ## Text 2565 ##
 Podbij wyspę Wikingów na zachodzie.
@@ -8085,7 +8085,7 @@ Pokonanie olbrzymów z północy okazało się trudniejsze niż przypuszczaliśm
 Naszych kapłanów wciąż niepokoją zsyłane im przez bogów wizje. Jaguar z łowcy stał się zwierzyną. Ze zmierzwioną sierścią i szaleństwem w oczach niespokojnie przemierza bezkresne krainy. Nie pora jednak myśleć o tym nieprzychylnym proroctwie. Czeka nas rozprawa z przeważającymi siłami wroga.
 ####
 ## Text 2576 ##
-Niestety, w pobliżu osiedla nie możesz liczyć na bogate złoża surowców. Na szczęście wyspa na południowym zachodzie wygląda bardziej obiecująco.
+Niestety, w pobliżu osiedla nie możesz liczyć na bogate złoża surowców. Na szczęście wyspa na południowym wschodzie wygląda bardziej obiecująco.
 ####
 ## Text 2577 ##
 Wikingowie to wymagający rywale. Minie dużo czasu nim dorównamy im militarnie. Chyba, że wydarzy się coś nieoczekiwanego...
@@ -8555,7 +8555,7 @@ Zadbaj o chleb jak najszybciej. Kamienie są poukrywane... Nie spiesz się zbytn
 Rozszerz się na południe, tam znajdziesz trochę miejsca!
 ####
 ## Text 2716 ##
-Szybkość przeważa nad użyciem siły... Nie zapomnij zabrać 5 rycerzy 3-go poziomu, 5 łuczników 3-go poziomu i 3 kapitanów na Wyspach Kanaryjskich!
+Szybkość przeważa nad użyciem siły... Nie zapomnij zabrać 5 rycerzy 3. poziomu, 5 łuczników 3. poziomu i 3 kapitanów na Wyspach Kanaryjskich!
 ####
 ## Text 2717 ##
 Strzeż się atakujących rzymskich oddziałów!
@@ -8854,7 +8854,7 @@ Tysiące dzięki, Wielki Wojowniku. Uwolniłeś tę wyspę od Olec'a Okrutnego i
 Dotrzyj swoimi żołnierzami do oczekujących statków w porcie. Siła bojowa musi składać się z co najmniej 1 wozu fundacyjnego, 10 żołnierzy i 5 złodziei. Jednostki wchodzą na pokład automatycznie, gdy dotrą do portu. Zwróć uwagę na czas. Łodzie odpływają na czas!
 ####
 ## Text 2814 ##
-Zbuduj nową flotę składającą się z 3 promów i 3 okrętów wojennych, z 10 żołnierzami 3-go poziomu dla każdej gałęzi sił zbrojnych, oraz z 3 wozami.
+Zbuduj nową flotę składającą się z 3 promów i 3 okrętów wojennych, z 10 żołnierzami 3. poziomu dla każdej gałęzi sił zbrojnych, oraz z 3 wozami.
 ####
 ## Text 2815 ##
 Zbierz 150 kamieni, aby zbudować święte głowy. Miejscowi podziękują ci jedzeniem! Jednak kamienie muszą zostać przekazane w ciągu następnych 1 1/2 godziny, aby kamienne głowy były gotowe na czas święta bogów Majów!
@@ -9101,7 +9101,7 @@ Wysłani żołnierze odnieśli sukces i weszli do świętego kręgu na wschodzie
 Ponieśliśmy klęskę...
 ####
 ## Text 2895 ##
-Eryk Rudy doskonale wie, jak nas uszczęśliwić! Nie staliśmy się grubi i leniwi - waleczna krew w naszych żyłach jest zbyt płomienna. Ale niewielka zmiana po wszystkich podbojach i bitwach nie zaszkodzi. Ważne jest, abyśmy dobrze się bawili, aby trzymać nudę na dystans! Ale te diabelskie dzieło, Eryk zaprosił wszystkie narody na wyścig łodzi, a nagrodą dla zwycięzcy jest nieodkryta kraina na Karaibach. Lato, słońce, piasek, wszystko co nasze jałowe i zimne ziemie nie są w stanie zaoferować. Pokusa jest wielka. Ale najpierw musimy dotrzeć do domu i odzyskać siły. Eksploracja Ameryki była męcząca. A więc, wy stare psy morskie, wkraczamy do wyścigu, stawiając czoła każdemu wyzwaniu... Niebezpieczeństwo to nasze drugie imię!
+Eryk Rudy doskonale wie, jak nas uszczęśliwić! Nie staliśmy się grubi i leniwi - waleczna krew w naszych żyłach jest zbyt płomienna. Ale niewielka zmiana po wszystkich podbojach i bitwach nie zaszkodzi. Ważne jest, abyśmy dobrze się bawili, aby trzymać nudę na dystans! Ale ten diabelny chwat Eryk zaprosił wszystkie narody na wyścig łodzi, a nagrodą dla zwycięzcy jest nieodkryta kraina na Karaibach. Lato, słońce, piasek, wszystko co nasze jałowe i zimne ziemie nie są w stanie zaoferować. Pokusa jest wielka. Ale najpierw musimy dotrzeć do domu i odzyskać siły. Eksploracja Ameryki była męcząca. A więc, wy stare psy morskie, wkraczamy do wyścigu, stawiając czoła każdemu wyzwaniu... Niebezpieczeństwo to nasze drugie imię!
 ####
 ## Text 2896 ##
 Na Odyna! Nie tylko staliśmy się grubi i leniwi, ale teraz jeszcze rządzeni głupotą. Wydaje się, że nikt już nie myśli poprawnie, cała nasza przeprawa była jedną, ciągłą pijatyką. I mamy dokładnie właściwą rzecz do tego nadmiaru: tony miodu pitnego. Byliśmy w stanie przeciwstawić się pływom morza. Ale w tej pływającej tawernie nie można znaleźć ani jednej skórki chleba. To nam nie pomaga; musimy wytrzeźwieć i znaleźć jedzenie. Słyszeliśmy pogłoski, że mag na tych ziemiach może zamienić miód pitny w jedzenie. Jeśli nie chcemy sami produkować ryb, chleba i mięsa, moglibyśmy spróbować przynieść nasz miód mędrcowi, ponieważ mamy go mnóstwo... Jeśli teraz nie zbierzemy się do kupy, zginiemy w tym bezbożnym miejscu!
@@ -9417,7 +9417,7 @@ Oś Symetrii
 Podbij i skolonizuj ziemie na północy i zachodzie!
 ####
 ## Text 3000 ##
-Zdobądź Święte Drzewo na południowym zachodzie!
+Zdobądź Święte Drzewo na południowym wschodzie!
 ####
 ## Text 3001 ##
 Pokonaj świętokradców niszczących świątynie!
@@ -9472,11 +9472,11 @@ Nasza kolonia wciąż się rozwija, a to musi pozostać naszym nadrzędnym celem
 Ziemie na północy znajdują się we władaniu plemienia Wikingów. Zwiadowcy donoszą, że prowadzące tam przejście lądowe stoi przed nami otworem, więc zaatakujemy z lądu. Jednak nasi kapłani donoszą o istnieniu legendarnego plemienia Majów. W swoich wizjach kapłani widzą żyzne i bogate ziemie Majów leżące na zachodzie. Mogłyby tam powstać ku chwale Jupitera nowe, prężne osady, lecz na drodze leży wielki ocean. Nim rozpoczniemy kampanię przeciwko Majom, musimy wybudować flotę. Niech bogowie nagrodzą nas zwycięstwem!
 ####
 ## Text 3018 ##
-Nasi wrogowie - Rzymianie urośli w siłę. Dwie potężne osady zagrażają naszej wolności. Dotychczas powrócił tylko jeden z wysłanych przez nas zwiadowców. Doniósł on o osiedlu innego plemienia Majów na południowym wschodzie. Jednak nie są oni wobec nas przyjaźnie nastawieni. Zwiadowca na próżno próbował nawiązać z nimi pokojowy kontakt. Ocalił życie jedynie dzięki mężnej walce. Ci Majowie nie chcą dzielić Świętego Drzewa z nikim!
+Nasi wrogowie - Rzymianie urośli w siłę. Dwie potężne osady zagrażają naszej wolności. Dotychczas powrócił tylko jeden z wysłanych przez nas zwiadowców. Doniósł on o osiedlu innego plemienia Majów na południowym wschodzie. Jednak nie są oni wobec nas przyjaźnie nastawieni. Zwiadowca na próżno próbował nawiązać z nimi pokojowy kontakt. Ocalił życie jedynie dzięki śmiałej ucieczce. Ci Majowie nie chcą dzielić Świętego Drzewa z nikim!
 Kapłani widzą Wielkiego Jaguara kroczącego niespokojnie w tę i z powrotem. Koniecznie trzeba go uspokoić. Musimy zdobyć Święte Drzewo znajdujące się na południowym wschodzie. Tylko to zapewni nam jego dalszą przychylność. Jednak wpierw musimy rzucić mocne przymierza Rzymian na kolana - ich osady leżą między nami a Świętym Drzewem. Do boju!
 ####
 ## Text 3019 ##
-Bogom niech będą dzięki za syte lata. Kruki Odyna wskazały naszym kapłanom święte miejsce. Tam wznieśliśmy świątynie na cześć bogów mających nas w swojej opiece. Przez długi czas sądziliśmy, że to miejsce jest naszą największą tajemnicą. Jednak podstępny Gundalf zdradził jego położenie naszym wrogom. Świętokradcy zniszczyli świątynie! Gundalf krótko cieszył się swym niecnie zdobytym bogactwem - gniew Odyna zabrał go do krainy umarłych! Lecz świętokradcy jeszcze nie zgrzeszyli...
+Bogom niech będą dzięki za syte lata. Kruki Odyna wskazały naszym kapłanom święte miejsce. Tam wznieśliśmy świątynie na cześć bogów mających nas w swojej opiece. Przez długi czas sądziliśmy, że to miejsce jest naszą największą tajemnicą. Jednak podstępny Gundalf zdradził jego położenie naszym wrogom. Świętokradcy zniszczyli świątynie! Gundalf krótko cieszył się swym niecnie zdobytym bogactwem - gniew Odyna zabrał go do krainy umarłych! Lecz świętokradcy jeszcze nie ponieśli kary...
 Nasz zwiad zlokalizował osiedla wrogów. To Rzymianie i Majowie. Ciężko będzie zdobyć ich osady. Naszych nieprzyjaciół chronią potężne góry. Przełęcze są wąskie i dobrze strzeżone. Jednak z pomocą Odyna, Młot Thora zmiażdży naszych wrogów, a nasi wojownicy wyjdą z tej bitwy zwycięsko!
 ####
 ## Text 3020 ##
@@ -9592,7 +9592,7 @@ Alarm Skryptu
 Kapłani jednak śpiewają inną pieśń. Snują opowieści o żyznej krainie pod południowym słońcem. Wzywa nas nowa przygoda. Zbudujmy nowe statki i ruszajmy ku nieznanym brzegom!
 ####
 ## Text 3057 ##
-Nasza flota jest w morzu i nareszcie odkrywamy nowe krainy. Wkrótce słońce południa rozgrzeje nasze dusze i napełni nas rządzą czynu. Kilka wysp wygląda zachęcająco.
+Nasza flota jest w morzu i nareszcie odkrywamy nowe krainy. Wkrótce słońce południa rozgrzeje nasze dusze i napełni nas żądzą czynu. Kilka wysp wygląda zachęcająco.
 Przed nami leży legendarne królestwo Tłustej Ziemi. W oddali widać cztery wyspy. Która z nich powinna być naszym pierwszym celem? Napotkamy wrogów czy zyskamy nowych przyjaciół? Czy w słońcu południa znajdziemy nowy dom? Ruszajmy ku ziemi obiecanej!
 ####
 ## Text 3058 ##
@@ -9803,7 +9803,7 @@ André "BB Greenart'' van Leyen
 Stefan "BB Puppetmaster'' Völker 
 Sascha "BB Classic" Kohlmann 
 Frank "BB Rente" Rentmeister 
-Dirk Wihelmy
+Dirk Wilhelmy
 ####
 ## Text 3116 ##
 Philipp "BB Eggface" Wetzel 
@@ -10125,7 +10125,7 @@ Alarm Skryptu
 Alarm Skryptu
 ####
 ## Text 3211 ##
-W naszym życiu zagościł pokój. Nasza osada nabiera życia, a my wciąż ją rozbudowujemy. Z pewnością Jupiter nam sprzyja! Powinniśmy złoży ofiarę na jego cześć. Chcemy, by był nam przychylny także w przyszłości. Od powstania osady krąży pewna legenda. Starsi opowiadają o legendarnym skarbie znajdującym się na południowym zachodzie, nieprzebranym bogactwie, z którego złota można by zbudować całe miasta! Musimy koniecznie odnaleźć ten skarb, aby zapewnić sobie opiekę Jupitera po wsze czasy.
+W naszym życiu zagościł pokój. Nasza osada nabiera życia, a my wciąż ją rozbudowujemy. Z pewnością Jupiter nam sprzyja! Powinniśmy złożyć ofiarę na jego cześć. Chcemy, by był nam przychylny także w przyszłości. Od powstania osady krąży pewna legenda. Starsi opowiadają o legendarnym skarbie znajdującym się na południowym zachodzie, nieprzebranym bogactwie, z którego złota można by zbudować całe miasta! Musimy koniecznie odnaleźć ten skarb, aby zapewnić sobie opiekę Jupitera po wsze czasy.
 ####
 ## Text 3212 ##
 Bogowie nam sprzyjają. Wydaje się, że uspokoiliśmy wielkiego Jaguara. Kapłani twierdzą, że w swoich wizjach widzą, jak spokojnie odpoczywa w dżungli. Chac, bóg deszczu, i Yumkaax, bóg zbóż, także są zadowoleni. Nasze pola dają obfite plony i nikt nie musi głodować. Możemy powiększyć naszą kolonię. Zaawansowana cywilizacja rośnie.
@@ -10248,7 +10248,7 @@ Alarm Skryptu
 Alarm Skryptu
 ####
 ## Text 3251 ##
-Dziwne istoty wylądowały na południowo-zachodnim brzegu. To chyba bogowie pragnący odwiedzić nas w naszej wspaniałej krainie - Meksyku. Wyślemy kapłana na ich spotkanie i przyjmiemy ich z wszystkimi honorami.
+Dziwne istoty wylądowały na południowo-wschodnim brzegu. To chyba bogowie pragnący odwiedzić nas w naszej wspaniałej krainie - Meksyku. Wyślemy kapłana na ich spotkanie i przyjmiemy ich z wszystkimi honorami.
 ####
 ## Text 3252 ##
 Mimo prób przepędzenia złodziei złota, ich inwazja dotarła aż do naszej stolicy. Teraz rozpoczęli oblężenie. Sami nie damy rady stawić im czoła, lecz pomoc jest już w drodze. Musimy wytrwać do czasu przybycia naszych przyjaciół.
@@ -10540,11 +10540,11 @@ Przystań@Zniszcz stocznię wroga!@Na północnym wschodzie znajduje się dobrze
 Zbuduj promy i okręty wojenne. Dobrym miejscem do lądowania jest znajdująca się w rękach wroga wyspa na północnym zachodzie. Przeciwnik nie będzie się nas tam spodziewał!
 ####
 ## Text 3344 ##
-Lano Estacado@Zdobądź oazę w Lano Estacado! Odszukaj Kamienny Krzyż i zajmij cały atol! Zniszcz zamek Wikingów oraz Piramidy Majów!@Wieki temu rdzenni mieszkańcy, plemię Majów, zostało wyparte przez obcych żeglarzy. Nie byli przygotowani do odparcia niespodziewanej inwazji hord Wikingów! Tylko jeden kapłan zdołał uciec łodzią w ostatniej chwili. Zakopał swój skarb na małym, ukrytym atolu otoczonym przez zdradzieckie rafy, i wzniósł w tym miejscu kamienny krzyż!
+Lano Estacado@Zdobądź oazę w Lano Estacado! Odszukaj Kamienny Krzyż i zajmij cały atol! Zniszcz zamek Wikingów oraz Piramidy Majów!@Wieki temu rdzenni mieszkańcy, plemię Majów, zostało wyparte przez obcych żeglarzy. Nie byli przygotowani do odparcia niespodziewanej inwazji hord Wikingów! Tylko jeden kapłan zdołał uciec łodzią w ostatniej chwili. Ocalił przy tym dużą część bogactw zrabowanych Majom. Zakopał ten skarb na małym, ukrytym atolu otoczonym przez zdradzieckie rafy, i wzniósł w tym miejscu kamienny krzyż!
 
 Odkryliśmy ten sekret w starym zwoju. Pchani żądzą odnalezienia tego legendarnego skarbu, wyruszyliśmy na poszukiwanie atolu z kamiennym krzyżem...
 
-Po wielu miesiącach poszukiwań, trafiliśmy na wyspę. To musiała być właśnie ta, której szukaliśmy! W jej sercu trafiliśmy na wielką pustynię, która odpowiadała opisowi. Droga przez pustynię oznaczona była kamiennymi kolumnami, mającymi ustrzec podróżników przez zabłądzeniem. Stąd wzięła się nazwa okolicy - Lana Estacado!
+Po wielu miesiącach poszukiwań, trafiliśmy na wyspę. To musiała być właśnie ta, której szukaliśmy! W jej sercu trafiliśmy na wielką pustynię, która odpowiadała opisowi. Droga przez pustynię oznaczona była kamiennymi kolumnami, mającymi ustrzec podróżników przez zabłądzeniem. Stąd wzięła się nazwa okolicy - Lano Estacado!
 
 Po środku pustyni znajdowała się cudownie piękna oaza. To tu mieliśmy odnaleźć wskazówki, które doprowadziłyby nas do właściwego celu naszej podróży: małego atolu, który był miejscem, gdzie spoczął ogromny skarb, oznaczony kamiennym krzyżem!
 
@@ -11771,7 +11771,7 @@ Kliknij tutaj by przejść dalej.
 Pokonaj najeźdźców z północy.
 ####
 ## Text 3738 ##
-Pokonaj Rzymian na zachodzie.
+Pokonaj Rzymian na wschodzie.
 ####
 ## Text 3739 ##
 Przegnaj rywali z twojej wyspy.
@@ -11836,9 +11836,9 @@ Zniszcz ich duże fortyfikacje (zamki)!
 Zniszcz fort Alonsa Alvárez Pinedo!
 ####
 ## Text 3758 ##
-Zniszcz 700-uset hiszpańskich żołnierzy i zwiększ siłę bojową do 150%!
+Zniszcz 700 hiszpańskich żołnierzy i zwiększ siłę bojową do 150%!
 
-Uważaj, aby nie stracić zbyt wielu własnych żołnierzy, ponieważ będziesz musiał wtedy zniszczyć ponad 700-uset Hiszpanów!
+Uważaj, aby nie stracić zbyt wielu własnych żołnierzy, ponieważ będziesz musiał wtedy zniszczyć ponad 700 Hiszpanów!
 ####
 ## Text 3759 ##
 Zniszcz port Cortés'a i odzyskaj świętą złotą statuę Ehecatl'a-Quetzalcoatl'a!
@@ -11871,19 +11871,19 @@ Dobra robota! Zniszczyłeś 1000-nego wroga, dlatego też udzielę ci pomocy, kt
 Dobra robota! Zniszczyłeś 1250-tego wroga, dlatego też udzielę ci pomocy, którą ci obiecano.
 ####
 ## Text 3769 ##
-Właśnie straciłeś 200-tnego żołnierza, więc musisz teraz zniszczyć kolejnych 200-tu wrogów.
+Właśnie straciłeś 200. żołnierza, więc musisz teraz zniszczyć kolejnych 200 wrogów.
 ####
 ## Text 3770 ##
-Właśnie straciłeś 300-tnego żołnierza, więc musisz teraz zniszczyć kolejnych 300-tu wrogów.
+Właśnie straciłeś 300. żołnierza, więc musisz teraz zniszczyć kolejnych 300 wrogów.
 ####
 ## Text 3771 ##
-Właśnie straciłeś 400-tnego żołnierza, więc musisz teraz zniszczyć kolejnych 400-tu wrogów.
+Właśnie straciłeś 400. żołnierza, więc musisz teraz zniszczyć kolejnych 400 wrogów.
 ####
 ## Text 3772 ##
-Właśnie straciłeś 500-tnego żołnierza, więc musisz teraz zniszczyć kolejnych 500-uset wrogów.
+Właśnie straciłeś 500. żołnierza, więc musisz teraz zniszczyć kolejnych 500 wrogów.
 ####
 ## Text 3773 ##
-Właśnie straciłeś 600-tnego żołnierza, więc musisz teraz zniszczyć kolejnych 600-uset wrogów.
+Właśnie straciłeś 600. żołnierza, więc musisz teraz zniszczyć kolejnych 600 wrogów.
 ####
 ## Text 3774 ##
 Cortés, hiszpański zdobywca, zmiażdżył Majów. Tylko niewielkiej grupie Majów, dowodzonej przez księcia Majów Itzamná, udało się uciec. Osiedlili się oni na dużym obszarze podmokłym, należącym do Huasteków.
@@ -11904,7 +11904,7 @@ Huastekowie miażdżą Hiszpanów przewodzonych przez Alonso Alváreza Pinedo. C
 
 Cortés jest wściekły i wysyła dwie kompanie, by zemścić się na Huastekach. Oba wojska otaczają osadę Huasteków.
 
-Utrzymaj się i zniszcz 700-uset Hiszpanów. Uważaj na własne oddziały: jeśli stracisz 200-tu żołnierzy, musisz zniszczyć 800-uset żołnierzy wroga, jeśli stracisz 300-tu żołnierzy, musisz zniszczyć 900-uset przeciwników. Będziesz jednak musiał zniszczyć maksymalnie 1300-tu Hiszpanów.
+Utrzymaj się i zniszcz 700 Hiszpanów. Uważaj na własne oddziały: jeśli stracisz 200 żołnierzy, musisz zniszczyć 800 żołnierzy wroga, jeśli stracisz 300 żołnierzy, musisz zniszczyć 900 przeciwników. Będziesz jednak musiał zniszczyć maksymalnie 1300 Hiszpanów.
 ####
 ## Text 3777 ##
 Huastekom zawsze udawało się opierać oddziałom Cortés'a, ale żołnierzom kapitana Martas'a Azevedo udało się podbić dla hiszpańskiej korony, jedno ze świętych miejsc z okazałą złotą statuą ku czci boga Ehecatl'a-Quetzalcoatl'a.
