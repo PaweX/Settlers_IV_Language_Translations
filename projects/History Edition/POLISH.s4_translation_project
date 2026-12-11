@@ -806,19 +806,19 @@ Oto trojańska uprawa słoneczników. Pamiętaj, że uprawa wymaga odpowiedniej 
 Wybór
 ####
 ## Text 245 ##
-Katapultier 1. poziomu
+Katapultier poziomu 1.
 ####
 ## Text 246 ##
 Oto katapultier pierwszego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera pierwszego poziomu musisz posiadać przenośną katapultę.
 ####
 ## Text 247 ##
-Katapultier 2. poziomu
+Katapultier poziomu 2.
 ####
 ## Text 248 ##
 Oto katapultier drugiego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera drugiego poziomu musisz posiadać przenośną katapultę i sztabkę złota.
 ####
 ## Text 249 ##
-Katapultier 3. poziomu
+Katapultier poziomu 3.
 ####
 ## Text 250 ##
 Oto katapultier trzeciego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera trzeciego poziomu musisz posiadać przenośną katapultę i dwie sztabki złota.
@@ -975,19 +975,19 @@ Balista
 Oto balista - potężna machina oblężnicza Trojan, wystrzeliwująca eksplodujące strzały. Balisty wyposażone są w specjalny mechanizm umożliwiający szybkie zastępowanie wystrzelonych pocisków.
 ####
 ## Text 301 ##
-Katapultier 1. poziomu
+Katapultier poziomu 1.
 ####
 ## Text 302 ##
 Oto katapultier pierwszego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera pierwszego poziomu musisz posiadać przenośną katapultę.
 ####
 ## Text 303 ##
-Katapultier 2. poziomu
+Katapultier poziomu 2.
 ####
 ## Text 304 ##
 Oto katapultier drugiego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera drugiego poziomu musisz posiadać przenośną katapultę i sztabkę złota.
 ####
 ## Text 305 ##
-Katapultier 3. poziomu
+Katapultier poziomu 3.
 ####
 ## Text 306 ##
 Oto katapultier trzeciego poziomu. Katapultierzy to szybka jednostka artyleryjska Trojan. Aby powołać katapultiera trzeciego poziomu musisz posiadać przenośną katapultę i dwie sztabki złota.
@@ -4227,55 +4227,55 @@ Zwiększ o 5
 Zwiększa o 5 ilość jednostek, które zostaną powołane.
 ####
 ## Text 1322 ##
-Wojownik z toporem, poziom 1
+Wojownik z toporem poziomu 1.
 ####
 ## Text 1323 ##
 Wojownik z toporem pierwszego poziomu. Zadają oni większe obrażenia lecz niestety sami mogą łatwo zginąć w walce.
 ####
 ## Text 1324 ##
-Wojownik z toporem, poziom 2
+Wojownik z toporem poziomu 2.
 ####
 ## Text 1325 ##
 Wojownik z toporem drugiego poziomu. Zadają oni większe obrażenia lecz niestety sami mogą łatwo zginąć w walce.
 ####
 ## Text 1326 ##
-Wojownik z toporem, poziom 3
+Wojownik z toporem poziomu 3.
 ####
 ## Text 1327 ##
 Wojownik z toporem trzeciego poziomu. Zadają oni większe obrażenia lecz niestety sami mogą łatwo zginąć w walce.
 ####
 ## Text 1328 ##
-Wojownik z dmuchawką, poziom 1
+Wojownik z dmuchawką poziomu 1.
 ####
 ## Text 1329 ##
 Wojownik z dmuchawką pierwszego poziomu. Wystrzeliwane przez nich pociski czasowo paraliżują trafionego wroga.
 ####
 ## Text 1330 ##
-Wojownik z dmuchawką, poziom 2
+Wojownik z dmuchawką poziomu 2.
 ####
 ## Text 1331 ##
 Wojownik z dmuchawką drugiego poziomu. Wystrzeliwane przez nich pociski czasowo paraliżują trafionego wroga.
 ####
 ## Text 1332 ##
-Wojownik z dmuchawką, poziom 3
+Wojownik z dmuchawką poziomu 3.
 ####
 ## Text 1333 ##
 Wojownik z dmuchawką trzeciego poziomu. Wystrzeliwane przez nich pociski czasowo paraliżują trafionego wroga.
 ####
 ## Text 1334 ##
-Łucznik, Poziom 1.
+Łucznik poziomu 1.
 ####
 ## Text 1335 ##
 Łucznik pierwszego poziomu. Łucznicy walczą na dystans i mogą wchodzić w skład załogi zamku lub wieży.
 ####
 ## Text 1336 ##
-Łucznik, Poziom 2.
+Łucznik poziomu 2.
 ####
 ## Text 1337 ##
 Łucznik drugiego poziomu. Łucznicy walczą na dystans i mogą wchodzić w skład załogi zamku lub wieży.
 ####
 ## Text 1338 ##
-Łucznik, Poziom 3.
+Łucznik poziomu 3.
 ####
 ## Text 1339 ##
 Łucznik trzeciego poziomu. Łucznicy walczą na dystans i mogą wchodzić w skład załogi zamku lub wieży.
@@ -4287,19 +4287,19 @@ Ciągle
 Kliknij tutaj by bez przerwy powoływać nowe oddziały.
 ####
 ## Text 1342 ##
-Medyk, Poziom 1.
+Medyk poziomu 1.
 ####
 ## Text 1343 ##
 Medyk pierwszego poziomu. Medyk nie ma większych szans w bezpośrednim starciu, ale potrafi leczyć twoich rannych żołnierzy na polu bitwy.
 ####
 ## Text 1344 ##
-Medyk, Poziom 2.
+Medyk poziomu 2.
 ####
 ## Text 1345 ##
 Medyk drugiego poziomu. Medyk nie ma większych szans w bezpośrednim starciu, ale potrafi leczyć twoich rannych żołnierzy na polu bitwy.
 ####
 ## Text 1346 ##
-Medyk, Poziom 3.
+Medyk poziomu 3.
 ####
 ## Text 1347 ##
 Medyk trzeciego  poziomu. Medyk nie ma większych szans w bezpośrednim starciu, ale potrafi leczyć twoich rannych żołnierzy na polu bitwy.
@@ -4317,19 +4317,19 @@ Dowódca
 Dowódca. Używając przycisków umieszczonych poniżej określ ilu Osadników zostanie przeszkolonych na Dowódców. Pamiętaj, że powołanie każdego z nich kosztuje trzy sztabki złota.
 ####
 ## Text 1352 ##
-Rycerz, Poziom 1
+Rycerz poziomu 1.
 ####
 ## Text 1353 ##
 Rycerz pierwszego poziomu. Rycerze to podstawowa jednostka militarna każdej liczącej się armii.
 ####
 ## Text 1354 ##
-Rycerz, Poziom 2
+Rycerz poziomu 2.
 ####
 ## Text 1355 ##
 Rycerz drugiego poziomu. Rycerze to podstawowa jednostka militarna każdej liczącej się armii.
 ####
 ## Text 1356 ##
-Rycerz, Poziom 3
+Rycerz poziomu 3.
 ####
 ## Text 1357 ##
 Rycerz trzeciego poziomu. Rycerze to podstawowa jednostka militarna każdej liczącej się armii.
